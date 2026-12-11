@@ -1270,8 +1270,8 @@ body {
 .svc-visual-wide {
   aspect-ratio: 2064 / 768;
 }
-.svc-visual img.frame-lower {
-  object-position: center 34%;
+.svc-visual-tall {
+  aspect-ratio: 486 / 1024;
 }
 .svc-visual img {
   position: absolute;
@@ -1303,7 +1303,9 @@ body {
   transform: scale(1.05);
 }
 .svc-visual.svc-visual-wide img,
-.svc-visual.svc-visual-wide:hover img {
+.svc-visual.svc-visual-wide:hover img,
+.svc-visual.svc-visual-tall img,
+.svc-visual.svc-visual-tall:hover img {
   transform: none;
 }
 .svc-visual:hover::after {
